@@ -6,7 +6,7 @@
 # This file defines the prompt template used by AI to analyze trending news.
 #
 # Available variables (automatically substituted during analysis):
-#   {language}            - Output language (configured via ai_analysis.language)
+#   {language}            - Output language (中文)
 #   {report_mode}         - Current report mode
 #   {report_type}         - Report type description
 #   {current_time}        - Current timestamp
