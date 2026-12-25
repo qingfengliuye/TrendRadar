@@ -186,7 +186,7 @@ web_search:
   # Search provider credentials (prefer WEB_SEARCH_API_KEY env var / GitHub Secret)
   providers:
     deepseek:
-      api_key: ""                     # Empty → reads WEB_SEARCH_API_KEY, or reuses AI_API_KEY if ai.model is DeepSeek
+      api_key: "sk-cddc4f1e141d4aa88a097ff472549b1a"                     # Empty → reads WEB_SEARCH_API_KEY, or reuses AI_API_KEY if ai.model is DeepSeek
       api_base: "https://api.deepseek.com"
       localization: ""                # Optional IP address to localize search results
 
