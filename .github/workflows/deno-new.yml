@@ -1,11 +1,13 @@
 on:
-push:
-branches: [main]
+  push:
+    branches: [main]
 jobs:
-build:
-runs-on: ubuntu-latest
-steps:
-
-- uses: actions/checkout@v4
-- uses: denoland/setup-deno@v1
-  
+  demo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 拉取代码
+        uses: actions/checkout@v4
+      - name: 运行Deno测试
+        uses: denoland/setup-deno@v1
+        with:
+            version: 1.x
